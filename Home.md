@@ -14,14 +14,16 @@ For our ECE 4180 final project we decided to create an alarm clock that sounds a
 
 
 ## Parts List
-
-* Mbed
-* Bluetooth Chip
-* LCD
-* Relay extension chord
-* Speaker
-* Class D Amp
+Below is a list of parts required to complete this project as well as links where you may purchase the materials. Note that wires and bread boards are not included in this list. 
+* **Microcontroller:**  Mbed LPC1768 (https://www.sparkfun.com/products/9564)
+* **Bluetooth Chip:** Adafruit Bluefruit LE UART Friend (https://www.adafruit.com/product/2479)
+* **LCD:** uLCD-144-G2 (https://www.sparkfun.com/categories/tags/4d-systems)
+* **Relay Extension Chord:** PowerSwitchTail (https://www.adafruit.com/product/268)
+* **Speaker:** Speaker with PCB Mount (https://www.sparkfun.com/products/11089)
+* **Class D Amp:** SparkFun Mono Audio Amp Breakout - TPA2005D1 (https://www.sparkfun.com/products/11044)
 
 ## Schematic
+
+
 ## Source Code
 
