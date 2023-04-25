@@ -3,7 +3,7 @@
 ## Team Members
 Laird Stewart, Rayan Khoury, Aman Koul, Benjamin Melville
 
-![breadboard](../breadboard.png)
+![breadboard](../breadboard.jpg)
 
 
 # Table of Contents
