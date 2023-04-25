@@ -42,10 +42,9 @@ Below is a list of parts required to complete this project as well as links wher
 Once the mbed powers up and you are connected to the device via the BlueFruit app, then you can control the alarm clock. The first thing that will come up is a prompt for the user to set the time as seen in the screenshot below. To set the time the user presses the left and right arrows to change the hour. After the hour is set the user can press 1 to move to the minute. Just as the hour was changed the user can once again press the left and right arrow keys to change the minute. Pressing 1 again locks in the time and the clock screen is displayed. If the user would like to to set an alarm, then all they have to do is press 1 again to bring up the set alarm screen. The alarm is set by pressing the left and right arrow keys to change the hour and minute and the 1 button is used to lock in both the hour and minute (just as was done to set the time). Once the alarm is set, the user just has to wait until it is time to wake up and then the lights will come on and an alarm will sound. To turn off the alarm the user can press the 2 button and to turn off the light the user can press the 3 button. 
 
 
-![breadboard](https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/set_time.jpg)
-![breadboard](https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/clock.jpg)
-![breadboard](https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/set_alarm.jpg)
-
+<img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/set_time.jpg" width="33%">
+<img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/clock.jpg" width="33%">
+<img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/set_alarm.jpg" width="33%">
 
 ## Schematic
 
