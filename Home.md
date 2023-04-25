@@ -54,7 +54,7 @@ Above you can see the three screens that are used throughout the project.
 
 <img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/schematic.jpeg" width="100%">
 
-Note: Vdd above is +5V. One 5V power supply can be used to power everything. The relay also has connection to wall outlet and source you are trying to power (i.e. the light you would like to turn on). We have not included these in the diagram.
+**Note:** Vdd above is +5V. One 5V power supply can be used to power everything. The relay also has connection to wall outlet and source you are trying to power (i.e. the light you would like to turn on). We have not included these in the diagram.
 
 ## Source Code
 
