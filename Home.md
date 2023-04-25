@@ -60,7 +60,7 @@ Above you can see the three screens that are used throughout the project.
 
 ## Source Code
 
-'''cpp
+```cpp
 #include "mbed.h"
 #include "rtos.h"
 #include "uLCD_4DGL.h"
@@ -398,5 +398,4 @@ int main() {
         Thread::wait(1000); 
     }
 }
-'''
-
+```
