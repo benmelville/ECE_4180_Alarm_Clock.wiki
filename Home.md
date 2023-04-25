@@ -3,6 +3,8 @@
 ## Team Members
 Laird Stewart, Rayan Khoury, Aman Koul, Benjamin Melville
 
+## Link to Video: https://www.youtube.com/watch?v=4VAbUvLrLRs
+
 ![breadboard](https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/breadboard.jpg)
 
 
