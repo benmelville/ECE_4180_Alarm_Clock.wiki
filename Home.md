@@ -46,7 +46,9 @@ Once the mbed powers up and you are connected to the device via the BlueFruit ap
 <img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/clock.jpg" width="33%">
 <img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/set_alarm.jpg" width="33%">
 
-Above you can see the three screens that are used throughout the project. Note that the text highlighted in <span style="color: red;">red</span> is the current text you are editing.
+Above you can see the three screens that are used throughout the project. 
+
+**Note:** The text highlighted in red is the current text you are editing.
 
 ## Schematic
 
