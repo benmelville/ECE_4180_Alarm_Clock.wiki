@@ -3,6 +3,9 @@
 ## Team Members
 Laird Stewart, Rayan Khoury, Aman Koul, Benjamin Melville
 
+![breadboard](../breadboard.png)
+
+
 # Table of Contents
 1. [Project Summary](#Project-Summary)
 2. [Parts List](#Parts-List)
