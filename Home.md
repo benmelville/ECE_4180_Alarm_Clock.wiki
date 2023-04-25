@@ -52,6 +52,7 @@ Above you can see the three screens that are used throughout the project.
 
 ## Schematic
 
+<img src="https://github.com/benmelville/ECE_4180_Alarm_Clock/blob/main/schematic.jpg" width="100%">
 
 
 
